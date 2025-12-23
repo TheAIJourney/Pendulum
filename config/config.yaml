@@ -1,0 +1,25 @@
+# Trading Configuration
+
+trading:
+  account_size: 100000
+  risk_per_trade_percent: 1.0
+  max_open_positions: 5
+  max_daily_loss_percent: 5.0
+  paper_trading: true
+
+filters:
+  min_volume: 500000
+  min_price: 500
+  atr_min_percent: 2.0
+  atr_max_percent: 5.0
+  roe_min_percent: 15.0  # Note: yfinance might not always provide ROE reliable for screening
+  rsi_min: 40
+  rsi_max: 70
+
+telegram:
+  bot_token: "YOUR_BOT_TOKEN"
+  chat_id: "YOUR_CHAT_ID"
+
+paths:
+  database: "data/trading.db"
+  nifty500_csv: "data/ind_nifty500list.csv"

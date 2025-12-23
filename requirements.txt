@@ -1,0 +1,10 @@
+yfinance
+pandas
+pandas_ta
+backtrader
+apscheduler
+streamlit
+python-telegram-bot
+sqlalchemy
+requests
+pyyaml
