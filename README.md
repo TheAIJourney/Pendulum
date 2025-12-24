@@ -36,14 +36,42 @@ A production-ready Python application for automated swing trading on NSE stocks 
 
 ### Option 1: Docker (Recommended)
 
-Run the entire system (Trading Bot + Dashboard) as background services:
+This is the easiest way to run the app as it handles all dependencies for you.
+
+#### 1. Prerequisites
+*   Ensure **Docker** and **Docker Compose** are installed.
+    *   *Windows/Mac*: Install [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+    *   *Linux*: Install `docker.io` and `docker-compose`.
+*   Make sure Docker is running (you should see the whale icon or be able to run `docker ps`).
+
+#### 2. Start the Application
+Open your terminal (Command Prompt, PowerShell, or Terminal) in the project folder and run:
 
 ```bash
+# Build and start the containers in the background
 docker-compose up --build -d
 ```
 
-*   **Dashboard**: Open [http://localhost:8501](http://localhost:8501)
-*   **Logs**: `docker-compose logs -f`
+#### 3. Verify it's Running
+Check the logs to make sure the services started correctly:
+
+```bash
+docker-compose logs -f
+```
+*   You should see "Scheduler started" for the trading bot.
+*   You should see a URL for the Streamlit dashboard.
+*   Press `Ctrl+C` to exit the log view (the app will keep running).
+
+#### 4. Access the Dashboard
+Open your web browser and go to:
+[http://localhost:8501](http://localhost:8501)
+
+#### 5. Stop the Application
+To stop and remove the containers:
+
+```bash
+docker-compose down
+```
 
 ### Option 2: Manual / Local Python
 
